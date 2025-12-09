@@ -8,7 +8,7 @@ import type { QuickMenuItem, QuickMenuProps } from "@/types/layout.types";
 import { useEffect, useState } from "react";
 
 // JSON 파일 직접 import
-import quickMenuData from "@/data/QuickMenu.json";
+import quickMenuData from "@/data/quickMenu.json";
 
 export const QuickMenu: React.FC<QuickMenuProps> = ({
   position = "bottom-right",
