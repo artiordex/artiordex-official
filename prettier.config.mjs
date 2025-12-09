@@ -38,7 +38,7 @@ export default {
     '^[./]',
 
     // CSS, 스타일 파일
-    '.(css|scss)$',
+    String.raw`.*\.(css|scss)$`,
   ],
 
   importOrderSeparation: true,

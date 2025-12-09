@@ -2,15 +2,16 @@
  * Description : tsconfig.json - 📌 React + Vite 환경에서 TypeScript 컴파일 옵션을 정의
  * Author : Shiwoo Min
  * Date : 2025-11-17
+ * 2025-12-09 - 컴파일 환경을 ES2022로 상향 조정
  */
 
 {
   "compilerOptions": {
     /* 기본 컴파일 환경 */
-    "target": "ES2020",
-    "module": "NodeNext",
-    "moduleResolution": "nodenext",
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
 
     /* JSX (React 자동 런타임) */
     "jsx": "react-jsx",
@@ -28,14 +29,13 @@
     /* 경로 alias */
     "baseUrl": ".",
     "paths": {
-      "@/*": ["apps/src/*"]
+      "@/*": ["./apps/src/*"]
     },
 
-    /* Vite가 번들링하므로 TS는 emit 불필요 */
+    /* Vite가 처리하므로 TS emit 불필요 */
     "noEmit": true
   },
 
-  /* 프로젝트 파일 */
-  "include": ["apps/**/*"],
+  "include": ["apps/**/*", "vite.config.ts"],
   "exclude": ["node_modules", "dist"]
 }

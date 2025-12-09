@@ -1,0 +1,37 @@
+[
+  {
+    "id": "location",
+    "icon": "ri-map-pin-2-line",
+    "label": "위치",
+    "href": "/location"
+  },
+  {
+    "id": "business",
+    "icon": "ri-briefcase-line",
+    "label": "비즈니스",
+    "href": "/business"
+  },
+  {
+    "id": "phone",
+    "icon": "ri-phone-line",
+    "label": "전화"
+  },
+  {
+    "id": "team",
+    "icon": "ri-team-line",
+    "label": "팀"
+  },
+  {
+    "id": "pc",
+    "icon": "ri-computer-line",
+    "label": "PC",
+    "href": "https://arti-labs.com",
+    "target": "_blank"
+  },
+  {
+    "id": "document",
+    "icon": "ri-file-text-line",
+    "label": "문서",
+    "href": "/docs"
+  }
+]

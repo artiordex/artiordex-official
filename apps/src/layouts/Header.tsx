@@ -137,7 +137,7 @@ const Header: React.FC = () => {
 
   return (
     <>
-      {/* ⭐ 헤더 */}
+      {/* 헤더 */}
       <header className="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex justify-between items-center h-16 relative">
@@ -150,11 +150,11 @@ const Header: React.FC = () => {
                 className="h-10 w-auto mr-2"
               />
               <h1 className="text-2xl font-bold text-blue-600 font-pretendard">
-                아티올덱스
+                ARTORDEX
               </h1>
             </Link>
 
-            {/* ⬅ 메뉴 */}
+            {/* 메뉴 */}
             <nav className="hidden lg:flex items-center space-x-3 ml-auto">
 
               {headerConfig.navItems.map(item => (
@@ -309,7 +309,7 @@ const Header: React.FC = () => {
               {/* 상단 */}
               <div className="flex items-center justify-between p-6 border-b border-gray-200">
                 <h2 className="text-xl font-bold text-blue-600">
-                  아티올덱스
+                  ARTIORDEX
                 </h2>
                 <button
                   type="button"

@@ -46,17 +46,17 @@ import LocationPage from "@/pages/about/find-us/page";
 /* About 라우트 구성 */
 const aboutRoutes: RouteObject[] = [
   { path: "/about", element: <AboutPage /> },
-  { path: "/about/vision-mission", element: <VisionMissionPage /> },
-  { path: "/about/ceo-message", element: <CEOMessagePage /> },
-  { path: "/about/history", element: <HistoryPage /> },
-  { path: "/about/core-values", element: <CoreValuesPage /> },
-  { path: "/about/certifications", element: <CertificationsPage /> },
-  { path: "/about/organization", element: <OrganizationPage /> },
-  { path: "/about/teams", element: <TeamPage /> },
-  { path: "/about/careers", element: <CareersPage /> },
-  { path: "/about/culture", element: <CulturePage /> },
-  { path: "/about/partnerships", element: <PartnershipsPage /> },
-  { path: "/about/find-us", element: <LocationPage /> },
+  // { path: "/about/vision-mission", element: <VisionMissionPage /> },
+  // { path: "/about/ceo-message", element: <CEOMessagePage /> },
+  // { path: "/about/history", element: <HistoryPage /> },
+  // { path: "/about/core-values", element: <CoreValuesPage /> },
+  // { path: "/about/certifications", element: <CertificationsPage /> },
+  // { path: "/about/organization", element: <OrganizationPage /> },
+  // { path: "/about/teams", element: <TeamPage /> },
+  // { path: "/about/careers", element: <CareersPage /> },
+  // { path: "/about/culture", element: <CulturePage /> },
+  // { path: "/about/partnerships", element: <PartnershipsPage /> },
+  // { path: "/about/find-us", element: <LocationPage /> },
 ];
 
 export default aboutRoutes;

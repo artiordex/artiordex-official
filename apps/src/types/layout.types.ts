@@ -218,14 +218,16 @@ export interface QuickMenuProps {
 /**
  * SectionProps - 섹션 레이아웃 컴포넌트 Props
  */
-export interface SectionProps extends React.HTMLAttributes<HTMLElement> {
-  spacing?: 'none' | 'sm' | 'md' | 'lg' | 'xl';
-  background?: 'transparent' | 'muted' | 'soft';
-  title?: string;
+export interface SectionProps extends Omit<React.HTMLAttributes<HTMLElement>, 'title'> {
+  spacing?: 'none' | 'sm' | 'md' | 'lg' | 'xl' | '2xl';
+  background?: 'transparent' | 'white' | 'muted' | 'soft' | 'dark' | 'gradient';
+  title?: React.ReactNode;
   subtitle?: string;
+  description?: string;
+  titleAlign?: 'left' | 'center' | 'right';
   actions?: React.ReactNode;
+  maxWidth?: '4xl' | '5xl' | '6xl' | '7xl' | 'full';
   children?: React.ReactNode;
-  className?: string;
 }
 
 /**

@@ -8,21 +8,16 @@ import { useEffect } from "react";
 import { useNavigate, useRoutes, type NavigateFunction } from "react-router-dom";
 
 /* 섹션별 RouteObject[] 자동 병합 */
-import aboutRoutes from "./about.routes";
 import baseRoutes from "./base.routes";
-import contactRoutes from "./contact.routes";
-import portfolioRoutes from "./portfolio.routes";
-import resourcesRoutes from "./resources.routes";
-import solutionsRoutes from "./solutions.routes";
 
 /* 전체 라우트를 하나의 배열로 정리 */
 const routes = [
   ...baseRoutes,
-  ...aboutRoutes,
-  ...portfolioRoutes,
-  ...solutionsRoutes,
-  ...contactRoutes,
-  ...resourcesRoutes,
+  // ...aboutRoutes,
+  //...portfolioRoutes,
+  //...solutionsRoutes,
+  //...contactRoutes,
+  //...resourcesRoutes,
 ];
 
 /* 전역 navigate Promise */

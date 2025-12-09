@@ -2,12 +2,14 @@
  * Description : tailwind.config.mjs - 📌 React + Vite + Tailwind CSS 설정
  * Author : Shiwoo Min
  * Date : 2025-11-17
+ * 2025-12-09 - tailwindcss-animate 플러그인 추가
  */
 
 import aspectRatio from "@tailwindcss/aspect-ratio";
 import forms from "@tailwindcss/forms";
-import typography from "@tailwindcss/typography";
 import lineClamp from "@tailwindcss/line-clamp";
+import typography from "@tailwindcss/typography";
+import animate from "tailwindcss-animate";
 
 /** @type {import('tailwindcss').Config} */
 const config = {
@@ -47,7 +49,13 @@ const config = {
     },
   },
 
-  plugins: [typography, forms, lineClamp, aspectRatio],
+  plugins: [
+  typography,
+  forms,
+  lineClamp,
+  aspectRatio,
+  animate,
+  ],
 };
 
 export default config;
