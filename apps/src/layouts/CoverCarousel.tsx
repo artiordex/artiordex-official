@@ -4,8 +4,8 @@
  * Date : 2025-11-17
  */
 
+import slidesData from "@/data/coverCarousel.json";
 import { useEffect, useState } from "react";
-import slidesData from "@/data/CoverCarousel.json";
 
 interface CoverItem {
   video: string;
