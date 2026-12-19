@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="72" height="72">
+  <title>Kmotion</title>
+  <rect width="64" height="64" rx="14" fill="#6536c7"/>
+  <path fill="#c6aaff" d="M11 20V44L20 39V25Z"/>
+  <path fill="#fff" d="M24 12V52L56 32Z"/>
+</svg>

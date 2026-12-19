@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Kpick</title>
+  <rect width="64" height="64" rx="14" fill="#1559c9"/>
+  <path fill="#fff" d="M11 12H53L45 20H11ZM11 26H26L27 34H11ZM11 40H28L29 48H11Z"/>
+  <path fill="#86f5ff" d="M30 24L57 37L45.5 40L53 51L46.5 55.5L39 44.5L34 54Z"/>
+</svg>

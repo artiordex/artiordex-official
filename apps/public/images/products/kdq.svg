@@ -1,0 +1,16 @@
+<!--
+=============================================================================
+파일명: kdq.svg
+경로: web/public/kdq.svg
+목적: KDQ의 품질 확인 표시를 작은 브라우저 탭에서도 구분하는 아이콘임
+작성자: AI전략팀
+작성일: 2026-12-12
+수정일: 2026-12-12
+=============================================================================
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <title>KDQ</title>
+  <rect width="60" height="60" rx="13" fill="#101b2b"/>
+  <circle cx="26" cy="28" r="15.3" fill="none" stroke="white" stroke-width="9.4"/>
+  <path d="M23 27 34.5 38.5 51 22 57 28 34.5 50.5 17 33Z" fill="#41e4cb" stroke="#101b2b" stroke-width="5" paint-order="stroke"/>
+</svg>

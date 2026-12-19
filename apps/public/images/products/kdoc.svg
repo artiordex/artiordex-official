@@ -1,0 +1,14 @@
+<!--
+파일명: kdoc.svg
+경로: apps/desktop/src/renderer/assets/kdoc.svg
+목적: 문서의 접힌 모서리와 K를 결합한 정사각형 심벌을 표시함
+작성자: AI전략팀
+작성일: 2026-12-13
+수정일: 2026-12-13
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Kdoc</title>
+  <rect width="64" height="64" rx="14" fill="#101b2b"/>
+  <path fill="#fff" d="M14 12H35L25 22V52H14ZM28 36L36 28L54 52H40Z"/>
+  <path fill="#41e4cb" d="M28 33V24L40 12H52Z"/>
+</svg>

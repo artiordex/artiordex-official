@@ -1,9 +1,10 @@
 {
-  "name": "github_pages",
-  "homepage": "https://artiordex.github.io/",
+  "name": "artiordex-official",
+  "homepage": "https://artiordex.github.io/artiordex-official/",
+  "packageManager": "pnpm@10.7.0",
   "version": "1.0.0",
   "private": true,
-  "description": "Artiordex AI · DX Platform Frontend (Web Prototype)",
+  "description": "Artiordex 공식 사이트 · 공고 원문 수집, 근거 검토, 문서 작성 예시",
   "author": "Shiwoo Min",
   "license": "MIT",
   "engines": {
