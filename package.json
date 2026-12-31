@@ -39,6 +39,7 @@
     "react-hook-form": "^7.62.0",
     "react-i18next": "^16.3.3",
     "react-router-dom": "^7.9.6",
+    "three": "0.180.0",
     "zustand": "^4.4.2"
   },
   "devDependencies": {
@@ -53,6 +54,7 @@
     "@types/react-dom": "^19.2.3",
     "@types/react-helmet": "^6.1.11",
     "@types/react-router-dom": "^5.3.3",
+    "@types/three": "0.180.0",
     "@typescript-eslint/eslint-plugin": "^8.42.0",
     "@typescript-eslint/parser": "^8.42.0",
     "@vitejs/plugin-react": "^5.0.2",

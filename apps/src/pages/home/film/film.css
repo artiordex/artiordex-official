@@ -1,0 +1,161 @@
+/*
+=============================================================================
+파일명: film.css
+경로: apps/src/pages/home/film/film.css
+목적: 가로 및 세로 필름의 여백, 재생 막대와 접근성 스타일을 정의함
+작성자: AI전략팀
+작성일: 2026-12-26
+수정일: 2026-12-26
+=============================================================================
+*/
+.film {
+  padding: var(--header) 1.5vw 0;
+}
+.film-frame {
+  background-color: #f4f8ff;
+  width: 100%;
+  height: min(56vw, calc(97svh - var(--header)));
+  min-height: min(49vw, 620px);
+  overflow: hidden;
+  position: relative;
+  border-radius: clamp(22px, 2.5vw, 42px);
+  color: #102752;
+  isolation: isolate;
+}
+.film-frame[data-night='true'] {
+  color: white;
+}
+.film-frame:fullscreen {
+  height: 100%;
+  min-height: 0;
+  border-radius: 0;
+}
+.film-art {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.film-transcript {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.film-controls {
+  position: absolute;
+  bottom: clamp(15px, 3.8%, 44px);
+  left: 6%;
+  right: 6%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  user-select: none;
+}
+.film-controls button {
+  width: 43px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+.film-controls > button:hover {
+  background: #7293ed33;
+}
+.film-controls > span {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  margin-inline: 10px;
+  font-weight: 600;
+}
+.film-chapters {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+}
+.film-chapters button {
+  width: auto;
+  flex: 1;
+  padding-inline: 3px;
+  min-width: 0;
+}
+.film-chapters button span {
+  width: 100%;
+  height: 4px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #5470aa3b;
+}
+.film-chapters button i {
+  display: block;
+  height: 100%;
+  background: #1f5cfa;
+  transform-origin: left;
+}
+.film-chapters button:is(:hover, :focus-visible) span {
+  height: 7px;
+}
+.film-frame[data-night='true'] .film-chapters button span {
+  background: #bfd6ff45;
+}
+.film-frame[data-night='true'] .film-chapters button i {
+  background: #73deff;
+}
+@media (max-aspect-ratio: 1/1) {
+  .film-frame {
+    height: min(163vw, calc(96svh - var(--header)));
+    min-height: 112vw;
+  }
+}
+@media (max-width: 740px), (max-height: 490px) {
+  .film-controls {
+    left: 3%;
+    right: 3%;
+    bottom: 1.5%;
+    gap: 0;
+  }
+  .film-controls > button {
+    width: 34px;
+    flex-shrink: 0;
+  }
+  .film-controls > span {
+    font-size: 12px;
+    margin-inline: 4px;
+  }
+  .film-chapters button {
+    padding-inline: 1.5px;
+  }
+  .film-chapters button span {
+    height: 3px;
+  }
+}
+
+.kinetic-hero {
+  padding: var(--header) 0 0;
+  background: #f9fafc;
+}
+.kinetic-hero .film-frame {
+  height: clamp(520px,calc(94svh - var(--header)),1020px);
+  min-height: 0;
+  background: #f9fafc;
+  border-radius: 0;
+}
+.kinetic-hero .film-frame:fullscreen {
+  height: 100%;
+}
+.kinetic-hero .film-art {
+  display: block;
+  height: calc(100% - 54px);
+  letter-spacing: normal;
+}
+.kinetic-hero .film-controls {
+  left: max(7%,calc((100% - 1500px)/2));
+  right: max(7%,calc((100% - 1500px)/2));
+  bottom: 12px;
+}
+@media (max-width:740px),(max-height:490px) {
+  .kinetic-hero .film-frame {height: max(395px,calc(94svh - var(--header)));}
+  .kinetic-hero .film-controls {left:4%;right:4%;bottom:6px;}
+}
